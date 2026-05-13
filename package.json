@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "start": "npm --prefix server start & npm --prefix client start",
+    "start:server": "npm --prefix server start",
+    "start:client": "npm --prefix client start",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix client test"
+  },
+  "dependencies": {
+    "axios": "^1.15.2",
+    "chart.js": "^4.5.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "mongoose": "^9.5.0",
+    "react-chartjs-2": "^5.3.1"
+  }
+}
